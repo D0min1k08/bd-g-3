@@ -1,3 +1,7 @@
 local 
 czwartek 
+<<<<<<< HEAD
 zmianadev2 czwarta linia 
+=======
+zmianadev1 czwarta linia 
+>>>>>>> fix_001
