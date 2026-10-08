@@ -1,5 +1,5 @@
 local 
-czwartek 
+czwarte1 
 <<<<<<< HEAD
 zmianadev2 czwarta linia 
 =======
